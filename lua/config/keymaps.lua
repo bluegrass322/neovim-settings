@@ -12,7 +12,7 @@ keys.set("n", "b]", "<cmd>bnext<cr>", noremap)
 
 -- Diagnostics
 -- keys.set("n", "<leader>dn", function()
--- 	vim.diagnostic.goto_next()
+-- vim.diagnostic.goto_next()
 -- end)
 
 -- Edit Code
@@ -38,6 +38,12 @@ keys.set("n", "gl", "$", { silent = true, desc = "Go to the end of the line" })
 
 -- Terminal
 keys.set("t", "<esc>", "<C-\\><C-n>", { silent = true, desc = "Escape insert mode" })
+
+-- LSP
+keys.set("n", "<C-k>", function() vim.diagnostic.open_float(nil, {focus=false}) end, noremap)
+-- keys.set('n', 'K', vim.lsp.buf.hover, { desc = 'Show hover' })
+keys.set('n', 'gd', vim.lsp.buf.definition, { desc = 'Go to definition' })
+keys.set('n', 'gi', vim.lsp.buf.implementation, { desc = 'Go to implementation'})
 
 -- Window
 -- keys.set("n", "<C-h>", "<C-w>h", { silent = true, desc = "Go to left window", remap = true })
@@ -67,14 +73,14 @@ if vim.g.vscode then
 	local vs = require("vscode-neovim")
 
 	keys.set("n", "b[", function()
-		vs.call("workbench.action.previousEditor")
+	vs.call("workbench.action.previousEditor")
 	end, { silent = true })
 	keys.set("n", "b]", function()
-		vs.call("workbench.action.nextEditor")
+	vs.call("workbench.action.nextEditor")
 	end, { silent = true })
 
 	keys.set("n", "<leader>e", function()
-		vs.call("workbench.action.toggleSidebarVisibility")
+	vs.call("workbench.action.toggleSidebarVisibility")
 	end, { silent = true })
 
 	-- Resize view size
