@@ -37,5 +37,5 @@ opt.wrap = false
 opt.conceallevel=0
 
 opt.expandtab = true
-opt.tabstop = 4
+opt.tabstop = 2
 opt.shiftwidth = 2
