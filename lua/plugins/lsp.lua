@@ -2,6 +2,7 @@ return {
  {
 	"https://github.com/nvim-treesitter/nvim-treesitter",
 	branch = 'main',
+	commit = "4916d65",
 	lazy = false,
 	build = ":TSUpdate",
 	opts = {
