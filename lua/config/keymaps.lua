@@ -16,7 +16,7 @@ keys.set("n", "b]", "<cmd>bnext<cr>", noremap)
 -- end)
 
 -- Edit Code
-keys.set("i", "jk", "<esc>", noremap)
+keys.set("i", "jk", "<esc><cmd>silent! update<cr>", noremap)
 keys.set("n", "s", '"_s', noremap)
 keys.set("n", "x", '"_x', noremap)
 -- keys.set("n", "<C-a>", "ggVG", { remap = true })
